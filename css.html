@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Cheat Sheet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Julia Welerson</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="css.html">CSS Cheat Sheet</a></li>
+                <li><a href="html.html">HTML Cheat Sheet</a></li>
+                <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Julia Welerson</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="index.html" onclick="toggleMenu()">Menu</a></li>
+                <li><a href="css.html" onclick="toggleMenu()">CSS Cheat Sheet</a></li>
+                <li><a href="html.html" onclick="toggleMenu()">HTML Cheat Sheet</a></li>
+                <li><a href="js.html" onclick="toggleMenu()">JavaScript Cheat Sheet</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <h1>CSS Cheat Sheet</h1>
+        <p>Common CSS properties, selectors, and functionalities for quick reference.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Property / Selector</th>
+                    <th>Description</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>color</td>
+                    <td>Sets the text color of an element.</td>
+                    <td><code>p &#123; color: blue; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>background-color</td>
+                    <td>Sets the background color of an element.</td>
+                    <td><code>div &#123; background-color: #f3f4f6; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>font-family</td>
+                    <td>Changes the font style used in an element.</td>
+                    <td><code>body &#123; font-family: Arial; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>font-size</td>
+                    <td>Controls the size of text.</td>
+                    <td><code>h1 &#123; font-size: 32px; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>margin</td>
+                    <td>Creates space outside the element border.</td>
+                    <td><code>.box &#123; margin: 20px; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>padding</td>
+                    <td>Creates space inside the element border.</td>
+                    <td><code>.box &#123; padding: 15px; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>border</td>
+                    <td>Adds a border around an element.</td>
+                    <td><code>.card &#123; border: 1px solid #ccc; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>border-radius</td>
+                    <td>Rounds the corners of an element.</td>
+                    <td><code>img &#123; border-radius: 10px; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>box-shadow</td>
+                    <td>Adds a shadow behind an element for depth.</td>
+                    <td><code>.card &#123; box-shadow: 0 4px 10px rgba(0,0,0,0.2); &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>width / height</td>
+                    <td>Sets the size of an element.</td>
+                    <td><code>.box &#123; width: 200px; height: 100px; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>display</td>
+                    <td>Controls layout behavior (block, inline, flex, grid).</td>
+                    <td><code>.container &#123; display: flex; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>flex</td>
+                    <td>Used inside flex containers to control item sizing.</td>
+                    <td><code>.item &#123; flex: 1; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>grid-template-columns</td>
+                    <td>Defines column structure in a CSS grid.</td>
+                    <td><code>.grid &#123; grid-template-columns: 1fr 1fr; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>:hover</td>
+                    <td>Applies styles when the user hovers over an element.</td>
+                    <td><code>button:hover &#123; background: black; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>@media</td>
+                    <td>Makes the design responsive for different screen sizes.</td>
+                    <td><code>@media (max-width: 600px) &#123; body &#123; font-size: 14px; &#125; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>position</td>
+                    <td>Controls how an element is placed (relative, absolute, fixed, sticky).</td>
+                    <td><code>.nav &#123; position: sticky; top: 0; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>z-index</td>
+                    <td>Controls stacking order of overlapping elements.</td>
+                    <td><code>.modal &#123; z-index: 999; &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>transition</td>
+                    <td>Adds smooth animation between property changes.</td>
+                    <td><code>.btn &#123; transition: 0.3s; &#125;</code></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="index.html">Menu</a></li>
+                    <li><a href="css.html">CSS Cheat Sheet</a></li>
+                    <li><a href="html.html">HTML Cheat Sheet</a></li>
+                    <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Julia Welerson, 2025.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

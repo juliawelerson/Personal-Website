@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Cheat Sheet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Julia Welerson</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="css.html">CSS Cheat Sheet</a></li>
+                <li><a href="html.html">HTML Cheat Sheet</a></li>
+                <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Julia Welerson</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="index.html" onclick="toggleMenu()">Menu</a></li>
+                <li><a href="css.html" onclick="toggleMenu()">CSS Cheat Sheet</a></li>
+                <li><a href="html.html" onclick="toggleMenu()">HTML Cheat Sheet</a></li>
+                <li><a href="js.html" onclick="toggleMenu()">JavaScript Cheat Sheet</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <h1>JavaScript Cheat Sheet</h1>
+        <p>Common JavaScript concepts, methods, and functionalities for quick reference.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Concept / Method</th>
+                    <th>Description</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>let</td>
+                    <td>Declares a block-scoped variable.</td>
+                    <td><code>let count = 0;</code></td>
+                </tr>
+                <tr>
+                    <td>const</td>
+                    <td>Declares a constant value that cannot be reassigned.</td>
+                    <td><code>const PI = 3.14;</code></td>
+                </tr>
+                <tr>
+                    <td>if / else</td>
+                    <td>Runs code based on a condition.</td>
+                    <td><code>if (x &gt; 5) &#123; alert("Hi"); &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>for loop</td>
+                    <td>Repeats code a specific number of times.</td>
+                    <td><code>for (let i=0; i&lt;5; i++) &#123; console.log(i); &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>function</td>
+                    <td>Defines reusable blocks of code.</td>
+                    <td><code>function greet() &#123; alert("Hello"); &#125;</code></td>
+                </tr>
+                <tr>
+                    <td>Arrow function</td>
+                    <td>Shorter syntax for writing functions.</td>
+                    <td><code>const add = (a,b) =&gt; a + b;</code></td>
+                </tr>
+                <tr>
+                    <td>document.getElementById()</td>
+                    <td>Selects an element by its ID.</td>
+                    <td><code>document.getElementById("title");</code></td>
+                </tr>
+                <tr>
+                    <td>querySelector()</td>
+                    <td>Selects the first matching element using CSS selectors.</td>
+                    <td><code>document.querySelector(".card");</code></td>
+                </tr>
+                <tr>
+                    <td>addEventListener()</td>
+                    <td>Executes code when an event occurs.</td>
+                    <td><code>btn.addEventListener("click", save);</code></td>
+                </tr>
+                <tr>
+                    <td>innerHTML</td>
+                    <td>Gets or sets HTML content inside an element.</td>
+                    <td><code>div.innerHTML = "&lt;p&gt;Text&lt;/p&gt;";</code></td>
+                </tr>
+                <tr>
+                    <td>console.log()</td>
+                    <td>Outputs messages to the browser console.</td>
+                    <td><code>console.log("Debug");</code></td>
+                </tr>
+                <tr>
+                    <td>Array.map()</td>
+                    <td>Creates a new array by transforming each item.</td>
+                    <td><code>numbers.map(n =&gt; n * 2);</code></td>
+                </tr>
+                <tr>
+                    <td>Array.filter()</td>
+                    <td>Creates a new array with items that match a condition.</td>
+                    <td><code>ages.filter(a =&gt; a &gt;= 18);</code></td>
+                </tr>
+                <tr>
+                    <td>Array.push()</td>
+                    <td>Adds a new item to the end of an array.</td>
+                    <td><code>items.push("New");</code></td>
+                </tr>
+                <tr>
+                    <td>Math.random()</td>
+                    <td>Generates a random number between 0 and 1.</td>
+                    <td><code>Math.random();</code></td>
+                </tr>
+                <tr>
+                    <td>setTimeout()</td>
+                    <td>Runs code once after a delay.</td>
+                    <td><code>setTimeout(showMsg, 1000);</code></td>
+                </tr>
+                <tr>
+                    <td>setInterval()</td>
+                    <td>Runs code repeatedly at a fixed interval.</td>
+                    <td><code>setInterval(update, 1000);</code></td>
+                </tr>
+                <tr>
+                    <td>localStorage</td>
+                    <td>Stores data in the browser for later use.</td>
+                    <td><code>localStorage.setItem("theme","dark");</code></td>
+                </tr>
+                <tr>
+                    <td>JSON.parse()</td>
+                    <td>Converts JSON text into a JavaScript object.</td>
+                    <td><code>JSON.parse(data);</code></td>
+                </tr>
+                <tr>
+                    <td>JSON.stringify()</td>
+                    <td>Converts a JavaScript object into JSON text.</td>
+                    <td><code>JSON.stringify(obj);</code></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="index.html">Menu</a></li>
+                    <li><a href="css.html">CSS Cheat Sheet</a></li>
+                    <li><a href="html.html">HTML Cheat Sheet</a></li>
+                    <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Julia Welerson, 2025.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

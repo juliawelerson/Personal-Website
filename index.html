@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julia Welerson</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <nav id="desktop-nav">
+    <div class="logo">Julia Welerson</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="index.html">Menu</a></li>
+        <li><a href="css.html">CSS Cheat Sheet</a></li>
+        <li><a href="html.html">HTML Cheat Sheet</a></li>
+        <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Julia Welerson</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="index.html" onclick="toggleMenu()">Menu</a></li>
+        <li><a href="css.html" onclick="toggleMenu()">CSS Cheat Sheet</a></li>
+        <li><a href="html.html" onclick="toggleMenu()">HTML Cheat Sheet</a></li>
+        <li><a href="js.html" onclick="toggleMenu()">JavaScript Cheat Sheet</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <section id="profile">
+    <div class="section__pic-container">
+      <img src="./assets/FAB_3869.jpg" alt="Julia Welerson" />
+    </div>
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Julia Welerson</h1>
+      <p class="section__text__p2">BVC's Student</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h1 class="title">About Me</h1>
+    </br>
+    <div class="section-container">
+      <div class="about-details-pic">
+        <img class="about-pic" src="./assets/IMG_0593.jpg" alt="Profile picture" />
+      </div>
+      <div class="about-details-container">
+        <div class="text-container">
+          <h2>Who am I?</h2>
+          <p>
+            My name is Julia Welerson, I am 24 years old, originally from Vitória, Espírito Santo, Brazil, and 
+            currently living in Calgary, Canada. I love cats, nature, traveling, and creative activities such as 
+            embroidery and crochet, which inspire my curiosity, creativity, and attention to detail.
+          </p>
+        </div>
+        <div class="text-container">
+          <h2>Studies</h2>
+          <p>
+            I hold a Bachelor’s degree in Graphic Design from FAESA (2024) and have a strong passion for User 
+            Experience design. I am currently studying Software Development at Bow Valley College, where I am 
+            developing technical skills and combining design and technology to create user-centered digital 
+            solutions.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="index.html">Menu</a></li>
+          <li><a href="css.html">CSS Cheat Sheet</a></li>
+          <li><a href="html.html">HTML Cheat Sheet</a></li>
+          <li><a href="js.html">JavaScript Cheat Sheet</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Julia Welerson, 2025.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
